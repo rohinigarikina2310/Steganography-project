@@ -6,7 +6,7 @@ The project demonstrates how data can be securely hidden inside an image using C
 
 # Features
 1. Encode secret messages into BMP images.
-2. Decode hidden messages from encode images.
+2. Decode hidden messages from encoded images.
 3. Supports text file handling.
 4. uses bitwise operations for data encoding and decoding.
 5. Uses modular programming with separate source and header files.
