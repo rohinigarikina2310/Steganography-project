@@ -30,11 +30,11 @@ The project demonstrates how data can be securely hidden inside an image using C
 Prerequisites
 1. GCC compiler
 2. C Programming environment
-- compilation
+- compilation :
  gcc test_encode.c encode.c decode.c -o steganography
-- encoding
+- encoding :
 ./steganography -e beautiful.bmp secret.txt
-- decoding
+- decoding :
 ./steganography -d stego.bmp
 
 
