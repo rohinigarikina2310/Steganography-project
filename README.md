@@ -38,13 +38,13 @@ Prerequisites
 ./steganography -d stego.bmp
 
 
-# How it Works
+## How it Works
 1.Select a BMP image.
 2.Provide the secret text file.
 3.Encode the secret message into the image.
 4.Decode the image to retrieve the hidden message.
 
-# Applications
+## Applications
 1.Data hiding
 2.Information Security
 3.Secure message sharing
